@@ -87,13 +87,14 @@
   </nav>
   <div class="header">
     <h1>Job Matches</h1>
-    <p class="meta">Run: <span>2026-12-01</span> &nbsp;·&nbsp; <span id="shown">0</span> of <span>0</span> jobs shown</p>
+    <p class="meta">Run: <span>2026-12-02</span> &nbsp;·&nbsp; <span id="shown">0</span> of <span>10</span> jobs shown</p>
   </div>
   <div class="controls">
     <input type="text" id="search" placeholder="Search title or location..." oninput="filter()" />
     <select id="company" onchange="filter()">
       <option value="">All companies</option>
-
+      <option value="Airbnb">Airbnb</option>
+      <option value="Databricks">Databricks</option>
     </select>
     <select id="sort" onchange="filter()">
       <option value="score">Sort: Score ↓</option>
@@ -105,7 +106,7 @@
   <div class="grid" id="grid"></div>
 
   <script>
-    const JOBS = [];
+    const JOBS = [{"title": "Staff Developer Advocate, AI and Machine Learning", "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8716192002", "company": "Databricks", "location": "San Francisco, California", "score": 100, "overlap": 0}, {"title": "Engineering Manager, Machine Learning", "url": "https://careers.airbnb.com/positions/8393726?gh_jid=8393726", "company": "Airbnb", "location": "San Francisco, CA", "score": 100, "overlap": 0}, {"title": "Machine Learning Engineer, Assistance Engineering", "url": "https://careers.airbnb.com/positions/7826337?gh_jid=7826337", "company": "Airbnb", "location": "Remote-USA", "score": 100, "overlap": 0}, {"title": "Senior Machine Learning Engineer, Trust", "url": "https://careers.airbnb.com/positions/8130355?gh_jid=8130355", "company": "Airbnb", "location": "San Francisco, CA", "score": 100, "overlap": 0}, {"title": "Senior Machine Learning Engineer, Trust", "url": "https://careers.airbnb.com/positions/8232153?gh_jid=8232153", "company": "Airbnb", "location": "San Francisco, CA", "score": 100, "overlap": 0}, {"title": "Senior Staff Machine Learning Engineer, Post Training", "url": "https://careers.airbnb.com/positions/7858738?gh_jid=7858738", "company": "Airbnb", "location": "Remote - USA", "score": 100, "overlap": 0}, {"title": "Senior Staff Machine Learning Engineer, Trust", "url": "https://careers.airbnb.com/positions/7592146?gh_jid=7592146", "company": "Airbnb", "location": "Remote - USA", "score": 100, "overlap": 0}, {"title": "Staff Data Scientist - Martech Platform (ML/Algos)", "url": "https://careers.airbnb.com/positions/8350696?gh_jid=8350696", "company": "Airbnb", "location": "Remote - USA", "score": 100, "overlap": 0}, {"title": "Staff Machine Learning Engineer, Assistance Engineering", "url": "https://careers.airbnb.com/positions/8024316?gh_jid=8024316", "company": "Airbnb", "location": "San Francisco, CA", "score": 100, "overlap": 0}, {"title": "Senior Data Scientist, People Analytics & Research", "url": "https://careers.airbnb.com/positions/8301515?gh_jid=8301515", "company": "Airbnb", "location": "Remote - USA", "score": 97, "overlap": 0}];
 
     function scoreColor(s) {
       if (s >= 95) return '#22c55e';
