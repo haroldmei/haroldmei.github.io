@@ -87,14 +87,13 @@
   </nav>
   <div class="header">
     <h1>Job Matches</h1>
-    <p class="meta">Run: <span>2026-12-10</span> &nbsp;·&nbsp; <span id="shown">0</span> of <span>2</span> jobs shown</p>
+    <p class="meta">Run: <span>2026-12-11</span> &nbsp;·&nbsp; <span id="shown">0</span> of <span>0</span> jobs shown</p>
   </div>
   <div class="controls">
     <input type="text" id="search" placeholder="Search title or location..." oninput="filter()" />
     <select id="company" onchange="filter()">
       <option value="">All companies</option>
-      <option value="Amazon">Amazon</option>
-      <option value="Anthropic">Anthropic</option>
+
     </select>
     <select id="sort" onchange="filter()">
       <option value="score">Sort: Score ↓</option>
@@ -106,7 +105,7 @@
   <div class="grid" id="grid"></div>
 
   <script>
-    const JOBS = [{"title": "Applied AI Engineering Manager, Beneficial Deployments,  Life Sciences (AI in Molecular Design)", "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506988008", "company": "Anthropic", "location": "San Francisco, CA | New York City, NY", "score": 100, "overlap": 0}, {"title": "Senior SDM, AI Engineering Amazon Leo, D2D Software, Amazon Leo, D2D Software", "url": "https://www.amazon.jobs/en/jobs/10625683/senior-sdm-ai-engineering-amazon-leo-d2d-software-amazon-leo-d2d-software", "company": "Amazon", "location": "Redmond, Washington, USA", "score": 82, "overlap": 0}];
+    const JOBS = [];
 
     function scoreColor(s) {
       if (s >= 95) return '#22c55e';
