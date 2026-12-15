@@ -87,14 +87,14 @@
   </nav>
   <div class="header">
     <h1>Job Matches</h1>
-    <p class="meta">Run: <span>2026-12-14</span> &nbsp;·&nbsp; <span id="shown">0</span> of <span>6</span> jobs shown</p>
+    <p class="meta">Run: <span>2026-12-15</span> &nbsp;·&nbsp; <span id="shown">0</span> of <span>5</span> jobs shown</p>
   </div>
   <div class="controls">
     <input type="text" id="search" placeholder="Search title or location..." oninput="filter()" />
     <select id="company" onchange="filter()">
       <option value="">All companies</option>
+      <option value="Airbnb">Airbnb</option>
       <option value="Anthropic">Anthropic</option>
-      <option value="Lyft">Lyft</option>
     </select>
     <select id="sort" onchange="filter()">
       <option value="score">Sort: Score ↓</option>
@@ -106,7 +106,7 @@
   <div class="grid" id="grid"></div>
 
   <script>
-    const JOBS = [{"title": "Staff+ Research Engineer, RL Data", "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509744008", "company": "Anthropic", "location": "San Francisco, CA", "score": 100, "overlap": 0}, {"title": "Staff+ Research Engineer, RL Data Platform", "url": "https://job-boards.greenhouse.io/anthropic/jobs/5404725008", "company": "Anthropic", "location": "San Francisco, CA | New York City, NY", "score": 100, "overlap": 0}, {"title": "Data Scientist, Algorithms - Dynamic Pricing", "url": "https://app.careerpuck.com/job-board/lyft/job/8856443002?gh_jid=8856443002", "company": "Lyft", "location": "San Francisco, CA", "score": 100, "overlap": 0}, {"title": "Data Scientist, Algorithms - Pricing - Rider Engagement", "url": "https://app.careerpuck.com/job-board/lyft/job/8908005002?gh_jid=8908005002", "company": "Lyft", "location": "San Francisco, CA", "score": 100, "overlap": 0}, {"title": "Senior Data Scientist, Algorithm, Lyft Biz", "url": "https://app.careerpuck.com/job-board/lyft/job/8620998002?gh_jid=8620998002", "company": "Lyft", "location": "San Francisco, CA", "score": 100, "overlap": 0}, {"title": "Senior Data Scientist, Algorithms, Lyft Biz", "url": "https://app.careerpuck.com/job-board/lyft/job/8621789002?gh_jid=8621789002", "company": "Lyft", "location": "New York, NY", "score": 100, "overlap": 0}];
+    const JOBS = [{"title": "Research Engineer / Performance Engineer, RL Distributed Systems", "url": "https://job-boards.greenhouse.io/anthropic/jobs/5438030008", "company": "Anthropic", "location": "San Francisco, CA | New York City, NY | Seattle, WA", "score": 100, "overlap": 0}, {"title": "Research Engineer / Research Scientist, RL Frontiers", "url": "https://job-boards.greenhouse.io/anthropic/jobs/5438044008", "company": "Anthropic", "location": "San Francisco, CA | New York City, NY | Seattle, WA", "score": 100, "overlap": 0}, {"title": "Research Engineer / Scientist, Pretraining", "url": "https://job-boards.greenhouse.io/anthropic/jobs/5468947008", "company": "Anthropic", "location": "Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY", "score": 100, "overlap": 0}, {"title": "Security Engineer / Research Engineer, RL Security", "url": "https://job-boards.greenhouse.io/anthropic/jobs/5458420008", "company": "Anthropic", "location": "San Francisco, CA | New York City, NY | Seattle, WA", "score": 100, "overlap": 0}, {"title": "Senior Staff Data Scientist - Community Engagement (Inference)", "url": "https://careers.airbnb.com/positions/8407159?gh_jid=8407159", "company": "Airbnb", "location": "San Francisco, CA", "score": 100, "overlap": 0}];
 
     function scoreColor(s) {
       if (s >= 95) return '#22c55e';
